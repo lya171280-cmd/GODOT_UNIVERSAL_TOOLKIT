@@ -1,0 +1,274 @@
+[
+ {
+  "name": "first-person-starter",
+  "repo": "Whimfoome/godot-4-First-Person-Starter",
+  "category": "character_controllers",
+  "mode": "source",
+  "status": "FAIL_download",
+  "reason": "no branch worked: main,master",
+  "installed": false
+ },
+ {
+  "name": "phantom-camera",
+  "repo": "ramokz/phantom-camera",
+  "category": "camera",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 848807,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "hitbox-hurtbox",
+  "repo": "CodingQuests/godot-hitbox-hurtbox",
+  "category": "combat",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 1208438,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "state-charts",
+  "repo": "derkorkes/godot-state-charts",
+  "category": "ai",
+  "mode": "source",
+  "status": "FAIL_download",
+  "reason": "no branch worked: main,master",
+  "installed": false
+ },
+ {
+  "name": "limboai",
+  "repo": "limbonux/limboai",
+  "category": "ai",
+  "mode": "release",
+  "release": "?",
+  "asset_list": [],
+  "status": "FAIL_no_asset",
+  "reason": "no asset matched (linux|x86_64|addon|template|extension).*(zip|tar\\.gz)$",
+  "installed": false
+ },
+ {
+  "name": "easy-vehicle-physics",
+  "repo": "DAShoe1/Godot-Easy-Vehicle-Physics",
+  "category": "physics",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 412817,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "jolt-kit",
+  "repo": "cytsts/godot-jolt-kit",
+  "category": "physics",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 418685,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "terrain3d",
+  "repo": "TokisanGames/Terrain3D",
+  "category": "terrain",
+  "mode": "release",
+  "release": "v1.1.0-stable",
+  "asset_list": [
+   "Terrain3D_v1.1.0-stable.zip"
+  ],
+  "status": "FAIL_no_asset",
+  "reason": "no asset matched (linux|addon|template|extension).*(zip|tar\\.gz)$",
+  "installed": false
+ },
+ {
+  "name": "hterrain",
+  "repo": "Zylann/godot_heightmap_plugin",
+  "category": "terrain",
+  "mode": "source",
+  "status": "OK",
+  "branch": "master",
+  "files": 1,
+  "size": 492959,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "shaders-showcase",
+  "repo": "UriiTogni/godot-shaders-showcase",
+  "category": "shaders",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 314693,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "reeboo-vfx",
+  "repo": "REEBO0/reeboo-stylized-vfx-free",
+  "category": "vfx",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 48040,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "anima",
+  "repo": "ceceppa/anima",
+  "category": "ui",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 3,
+  "size": 17328956,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "debug-draw-3d",
+  "repo": "DmitriySalnikov/godot-debug-draw-3d",
+  "category": "optimization",
+  "mode": "release",
+  "release": "?",
+  "asset_list": [],
+  "status": "FAIL_no_asset",
+  "reason": "no asset matched (linux|template|addon).*(zip|tar\\.gz)$",
+  "installed": false
+ },
+ {
+  "name": "dialogic",
+  "repo": "dialogic-godot/dialogic",
+  "category": "tools/dialogue",
+  "mode": "release",
+  "release": "2.0-alpha-20",
+  "asset_list": [],
+  "status": "FAIL_no_asset",
+  "reason": "no asset matched (addon|plugin|dialogic).*(zip)$",
+  "installed": false
+ },
+ {
+  "name": "quest-system",
+  "repo": "ShomyKohai/quest-system",
+  "category": "tools/quests",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 33511,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "inventory-save-kit",
+  "repo": "recordingbeats/inventory-save-kit-lite",
+  "category": "tools/inventory_save",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 27253,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "save-system",
+  "repo": "CodingQuests/godot-save-system",
+  "category": "tools/inventory_save",
+  "mode": "source",
+  "status": "OK",
+  "branch": "main",
+  "files": 1,
+  "size": 200444,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "gdunit4",
+  "repo": "MikeSchulze/gdUnit4",
+  "category": "tools/testing",
+  "mode": "release",
+  "release": "?",
+  "asset_list": [],
+  "status": "FAIL_no_asset",
+  "reason": "no asset matched (addon|gdunit).*(zip)$",
+  "installed": false
+ },
+ {
+  "name": "git-plugin",
+  "repo": "godotengine/godot-git-plugin",
+  "category": "tools",
+  "mode": "release",
+  "release": "v3.3.0",
+  "asset_list": [
+   "godot-git-plugin-v3.3.0.zip"
+  ],
+  "status": "FAIL_no_asset",
+  "reason": "no asset matched (linux|addon|template).*(zip)$",
+  "installed": false
+ },
+ {
+  "name": "aseprite-wizard",
+  "repo": "viniciusgerevini/godot-aseprite-wizard",
+  "category": "tools",
+  "mode": "source",
+  "status": "FAIL_download",
+  "reason": "no branch worked: main,master",
+  "installed": false
+ },
+ {
+  "name": "tiled-importer",
+  "repo": "vnen/godot-tiled-importer",
+  "category": "tools",
+  "mode": "source",
+  "status": "OK",
+  "branch": "master",
+  "files": 1,
+  "size": 24294,
+  "installed": true,
+  "android": "android_bin:no"
+ },
+ {
+  "name": "godot-sqlite",
+  "repo": "2shady4u/godot-sqlite",
+  "category": "tools/database",
+  "mode": "release",
+  "release": "v4.9",
+  "asset_list": [
+   "addons.zip",
+   "demo.zip"
+  ],
+  "status": "OK",
+  "files": 1,
+  "installed": true,
+  "android": "android_bin:YES"
+ },
+ {
+  "name": "godotsteam",
+  "repo": "GodotSteam/GodotSteam",
+  "category": "tools/networking",
+  "mode": "release",
+  "release": "v4.24",
+  "asset_list": [
+   "godotsteam-g452-s165-gs424-templates.tar.xz",
+   "godotsteam-g472-s165-gs424-templates.tar.xz",
+   "macos-g452-s165-gs424-editor.tar.xz",
+   "macos-g472-s165-gs424-editor.tar.xz"
+  ],
+  "status": "FAIL_no_asset",
+  "reason": "no asset matched (linux|addon|template|extension).*(zip|tar\\.gz)$",
+  "installed": false
+ }
+]

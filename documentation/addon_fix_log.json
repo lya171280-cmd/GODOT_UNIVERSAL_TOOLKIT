@@ -1,0 +1,80 @@
+[
+ {
+  "name": "statecharts",
+  "status": "OK",
+  "repo": "derkork/godot-statecharts",
+  "branch": "main",
+  "files": 1
+ },
+ {
+  "name": "tps-controller",
+  "status": "OK",
+  "repo": "gdquest-demos/godot-4-3d-third-person-controller",
+  "branch": "main",
+  "files": 1
+ },
+ {
+  "name": "fps-controller",
+  "status": "OK",
+  "repo": "expressobits/character-controller",
+  "branch": "main",
+  "files": 1
+ },
+ {
+  "name": "beehave",
+  "status": "FAIL",
+  "repo": "bitbrain/beehave"
+ },
+ {
+  "name": "aseprite-wizard",
+  "status": "OK",
+  "repo": "viniciusgerevini/godot-aseprite-wizard",
+  "branch": "godot_4",
+  "files": 1
+ },
+ {
+  "name": "dialogic",
+  "status": "OK",
+  "repo": "dialogic-godot/dialogic",
+  "branch": "main",
+  "files": 1
+ },
+ {
+  "name": "gdunit4",
+  "status": "OK",
+  "repo": "MikeSchulze/gdUnit4",
+  "branch": "master",
+  "files": 1
+ },
+ {
+  "name": "limboai-src",
+  "status": "FAIL",
+  "repo": "limbonux/limboai"
+ },
+ {
+  "name": "debug-draw-3d-src",
+  "status": "FAIL",
+  "repo": "DmitriySalnikov/godot-debug-draw-3d"
+ },
+ {
+  "name": "terrain3d",
+  "status": "OK",
+  "repo": "TokisanGames/Terrain3D",
+  "release": "v1.1.0-stable",
+  "files": 1
+ },
+ {
+  "name": "git-plugin",
+  "status": "OK",
+  "repo": "godotengine/godot-git-plugin",
+  "release": "v3.3.0",
+  "files": 1
+ },
+ {
+  "name": "godotsteam-templates",
+  "status": "OK",
+  "repo": "GodotSteam/GodotSteam",
+  "release": "v4.24",
+  "files": 1
+ }
+]

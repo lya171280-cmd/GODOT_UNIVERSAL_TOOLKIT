@@ -1,0 +1,9 @@
+# oversized binaries (>90MB) kept local — documented in documentation/large_files_local.md
+addons/ai/limboai/godot-lib.template_*.aar
+addons/ai/limboai/godot.linuxbsd.editor.x86_64
+addons/tools/networking/godotsteam-templates/win32/*.exe
+addons/tools/networking/godotsteam-templates/win64/*.exe
+addons/tools/networking/godotsteam-templates/macos/macos.zip
+tests/import_test/.godot/
+*.zip
+__pycache__/

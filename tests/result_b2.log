@@ -1,0 +1,1054 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+ERROR: Could not create directory: '/home/user/.config/godot'.
+   at: make_dir_recursive (core/io/dir_access.cpp:179)
+ERROR: Could not create editor config directory: /home/user/.config/godot
+   at: EditorPaths (editor/file_system/editor_paths.cpp:216)
+
+ERROR: Cannot open directory '/home/user/.config/godot/feature_profiles'.
+   at: _update_profile_list (editor/settings/editor_feature_profile.cpp:392)
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+WARNING: Detected another project.godot at res://addons/inventory_save/save-system/godot-save-system-main. The folder will be ignored.
+     at: _should_skip_directory (editor/file_system/editor_file_system.cpp:3497)
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (434 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | AnimaBehaviour[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | _AnimaConditional[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | AnimaDuration[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | AnimaEase[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | AnimaGridMotion[39m[0m
+[   1% ] [90m[1mupdate_scripts_classes[22m | AnimaGroupDistribution[39m[0m
+[   1% ] [90m[1mupdate_scripts_classes[22m | AnimaGroupMotion[39m[0m
+[   1% ] [90m[1mupdate_scripts_classes[22m | AnimaGroupOrder[39m[0m
+[   1% ] [90m[1mupdate_scripts_classes[22m | AnimaKeyframeMotion[39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | AnimaKeyframeStop[39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | AnimaKeyframeTrack[39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | AnimaMotion[39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | Motion[39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | _AnimaParallel[39m[0m
+[   3% ] [90m[1mupdate_scripts_classes[22m | AnimaPivot[39m[0m
+[   3% ] [90m[1mupdate_scripts_classes[22m | AnimaPropertyMotion[39m[0m
+[   3% ] [90m[1mupdate_scripts_classes[22m | _AnimaRace[39m[0m
+[   3% ] [90m[1mupdate_scripts_classes[22m | _AnimaRepeat[39m[0m
+[   4% ] [90m[1mupdate_scripts_classes[22m | _AnimaSequence[39m[0m
+[   4% ] [90m[1mupdate_scripts_classes[22m | _AnimaStagger[39m[0m
+[   4% ] [90m[1mupdate_scripts_classes[22m | AnimaTargetCollection[39m[0m
+[   4% ] [90m[1mupdate_scripts_classes[22m | AnimaTargetReference[39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | AnimaValue[39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | Anima[39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | AnimaAnimationRegistry[39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | AnimaConditionalInstance[39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | AnimaExecutionRecord[39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | AnimaGridMotionFactory[39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | AnimaGroupMotionFactory[39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | AnimaGroupPlayback[39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | AnimaGroupScheduler[39m[0m
+[   7% ] [90m[1mupdate_scripts_classes[22m | AnimaItemMotionFactory[39m[0m
+[   7% ] [90m[1mupdate_scripts_classes[22m | AnimaKeyframeMotionInstance[39m[0m
+[   7% ] [90m[1mupdate_scripts_classes[22m | AnimaLayoutTransition[39m[0m
+[   7% ] [90m[1mupdate_scripts_classes[22m | AnimaMotionInstance[39m[0m
+[   8% ] [90m[1mupdate_scripts_classes[22m | AnimaNodeProxy[39m[0m
+[   8% ] [90m[1mupdate_scripts_classes[22m | AnimaOnMotionFactory[39m[0m
+[   8% ] [90m[1mupdate_scripts_classes[22m | AnimaParallelInstance[39m[0m
+[   8% ] [90m[1mupdate_scripts_classes[22m | AnimaPlanarAccess[39m[0m
+[   8% ] [90m[1mupdate_scripts_classes[22m | AnimaPlayback[39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | AnimaPropertyMotionInstance[39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | AnimaRaceInstance[39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | AnimaRepeatInstance[39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | AnimaRuntime[39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | AnimaSequenceInstance[39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | AnimaStaggerInstance[39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | AnimaTargetResolver[39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | AnimaValueContext[39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  19% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  19% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  19% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  19% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | GutErrorTracker[39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | GutMain[39m[0m
+[  21% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  21% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  21% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  21% ] [90m[1mupdate_scripts_classes[22m | GutConstants[39m[0m
+[  22% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  22% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  22% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  22% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  22% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | GutTrackedError[39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | GutHookScript[39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  24% ] [90m[1mupdate_scripts_classes[22m | GutInputFactory[39m[0m
+[  24% ] [90m[1mupdate_scripts_classes[22m | GutInputSender[39m[0m
+[  24% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  24% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | GutStringUtils[39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | GutTest[39m[0m
+[  29% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  29% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  29% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  29% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | GutUtils[39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  31% ] [90m[1mupdate_scripts_classes[22m | HiDPIScale[39m[0m
+[  31% ] [90m[1mupdate_scripts_classes[22m | DialogicGameHandler[39m[0m
+[  31% ] [90m[1mupdate_scripts_classes[22m | DialogicResourceUtil[39m[0m
+[  31% ] [90m[1mupdate_scripts_classes[22m | DialogicUtil[39m[0m
+[  31% ] [90m[1mupdate_scripts_classes[22m | DialogicSubsystem[39m[0m
+[  32% ] [90m[1mupdate_scripts_classes[22m | DialogicIndexer[39m[0m
+[  32% ] [90m[1mupdate_scripts_classes[22m | DialogicSaveState[39m[0m
+[  32% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  32% ] [90m[1mupdate_scripts_classes[22m | DialogicCharacterEditorMainSection[39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | DialogicCharacterEditorPortraitSection[39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | DialogicCharacterPrefixSuffixSection[39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | DCSS[39m[0m
+[  36% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  36% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  36% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  36% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | DialogicSidebar[39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  38% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  38% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  38% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  38% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | DialogicVisualEditorFieldNumber[39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  43% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  43% ] [90m[1mupdate_scripts_classes[22m | DialogicVisualEditorFieldVector[39m[0m
+[  43% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  43% ] [90m[1mupdate_scripts_classes[22m | DialogicVisualEditorField[39m[0m
+[  44% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  44% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  44% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  44% ] [90m[1mupdate_scripts_classes[22m | DialogicCsvFile[39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | DialogicSettingsPage[39m[0m
+[  47% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  47% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  47% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  47% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  49% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  49% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  49% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  49% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | DialogicEditor[39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | DialogicRichTextTransitionEffect[39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  52% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  52% ] [90m[1mupdate_scripts_classes[22m | DialogicAudioEvent[39m[0m
+[  52% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  52% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  55% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  55% ] [90m[1mupdate_scripts_classes[22m | DialogicBackgroundTransition[39m[0m
+[  55% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  55% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  56% ] [90m[1mupdate_scripts_classes[22m | DialogicBackground[39m[0m
+[  56% ] [90m[1mupdate_scripts_classes[22m | DialogicBackgroundEvent[39m[0m
+[  56% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  56% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_BackgroundHolder[39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | DialogicCallEvent[39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  59% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  59% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  59% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  59% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  61% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  61% ] [90m[1mupdate_scripts_classes[22m | DialogicAnimation[39m[0m
+[  61% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  61% ] [90m[1mupdate_scripts_classes[22m | DialogicPortraitAnimationUtil[39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | DialogicPortrait[39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | DialogicCharacterEvent[39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_PortraitContainer[39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  63% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  63% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  63% ] [90m[1mupdate_scripts_classes[22m | DialogicChoiceEvent[39m[0m
+[  63% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_ButtonSound[39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_ChoiceButton[39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | DialogicClearEvent[39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | DialogicCommentEvent[39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | DialogicConditionEvent[39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | DialogicEndBranchEvent[39m[0m
+[  67% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  67% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  67% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  67% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  68% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  68% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  68% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  68% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  68% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | DialogicEndTimelineEvent[39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | DialogicGlossaryEvent[39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | DialogicGlossary[39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | DialogicHistoryEvent[39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | DialogicJumpEvent[39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | DialogicLabelEvent[39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | DialogicReturnEvent[39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | DialogicSaveEvent[39m[0m
+[  77% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  77% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  77% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  77% ] [90m[1mupdate_scripts_classes[22m | DialogicSettingEvent[39m[0m
+[  77% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  78% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  78% ] [90m[1mupdate_scripts_classes[22m | DialogicSignalEvent[39m[0m
+[  78% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  78% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | DialogicStylesUtil[39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | DialogicStyleEvent[39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_StyleLayer[39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | DialogicAutoAdvance[39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | DialogicAutoSkip[39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | DialogicTextEvent[39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | DialogicManualAdvance[39m[0m
+[  83% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_DialogText[39m[0m
+[  83% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_Input[39m[0m
+[  83% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_NameLabel[39m[0m
+[  83% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_NextIndicator[39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_TypeSounds[39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | DialogicTextInputEvent[39m[0m
+[  85% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  85% ] [90m[1mupdate_scripts_classes[22m | DialogicNode_TextInput[39m[0m
+[  85% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  85% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  85% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | DialogicVariableEvent[39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | DialogicVoiceEvent[39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | DialogicWaitEvent[39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | DialogicWaitInputEvent[39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | DialogicCharacter[39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | DialogicCharacterFormatLoader[39m[0m
+[  89% ] [90m[1mupdate_scripts_classes[22m | DialogicCharacterFormatSaver[39m[0m
+[  89% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  89% ] [90m[1mupdate_scripts_classes[22m | DialogicLayoutBase[39m[0m
+[  89% ] [90m[1mupdate_scripts_classes[22m | DialogicLayoutLayer[39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | DialogicStyle[39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | DialogicStyleLayer[39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | DialogicEvent[39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | DialogicFlexVector[39m[0m
+[  91% ] [90m[1mupdate_scripts_classes[22m | DialogicTimeline[39m[0m
+[  91% ] [90m[1mupdate_scripts_classes[22m | DialogicTimelineFormatLoader[39m[0m
+[  91% ] [90m[1mupdate_scripts_classes[22m | DialogicTimelineFormatSaver[39m[0m
+[  91% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  91% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  92% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  92% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  92% ] [90m[1mupdate_scripts_classes[22m | DebugUI[39m[0m
+[  92% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | Vehicle[39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | VehicleController[39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | Wheel[39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | ISKInventory[39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | ISKItemDatabase[39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | ISKItemDefinition[39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | ISKItemStack[39m[0m
+[  95% ] [90m[1mupdate_scripts_classes[22m | ISKSaveFile[39m[0m
+[  95% ] [90m[1mupdate_scripts_classes[22m | ISKSaveManager[39m[0m
+[  95% ] [90m[1mupdate_scripts_classes[22m | ISKInventoryGrid[39m[0m
+[  95% ] [90m[1mupdate_scripts_classes[22m | ISKSlotView[39m[0m
+[  96% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  96% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  96% ] [90m[1mupdate_scripts_classes[22m | JoltKit[39m[0m
+[  96% ] [90m[1mupdate_scripts_classes[22m | JoltKitProjectFile[39m[0m
+[  97% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  97% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  97% ] [90m[1mupdate_scripts_classes[22m | AbstractQuestManagerAPI[39m[0m
+[  97% ] [90m[1mupdate_scripts_classes[22m | ActiveQuestPool[39m[0m
+[  97% ] [90m[1mupdate_scripts_classes[22m | AvailableQuestPool[39m[0m
+[  98% ] [90m[1mupdate_scripts_classes[22m | BaseQuestPool[39m[0m
+[  98% ] [90m[1mupdate_scripts_classes[22m | CompletedQuestPool[39m[0m
+[  98% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  98% ] [90m[1mupdate_scripts_classes[22m | QuestSystemManagerAPI[39m[0m
+[  99% ] [90m[1mupdate_scripts_classes[22m | Quest[39m[0m
+[  99% ] [90m[1mupdate_scripts_classes[22m | QuestSystemSettings[39m[0m
+[  99% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+SCRIPT ERROR: Parse Error: Could not parse global class "DialogicCharacter" from "res://addons/dialogic/dialogic/Resources/character.gd".
+          at: GDScript::reload (res://addons/dialogic/dialogic/Resources/CharacterResourceLoader.gd:51)
+SCRIPT ERROR: Parse Error: Could not parse global class "DialogicCharacter" from "res://addons/dialogic/dialogic/Resources/character.gd".
+          at: GDScript::reload (res://addons/dialogic/dialogic/Resources/CharacterResourceLoader.gd:62)
+ERROR: Failed to load script "res://addons/dialogic/dialogic/Resources/CharacterResourceLoader.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+ERROR: Failed to add a custom resource loader, script 'res://addons/dialogic/dialogic/Resources/CharacterResourceLoader.gd' does not inherit 'ResourceFormatLoader'.
+   at: add_custom_resource_format_loader (core/io/resource_loader.cpp:1668)
+SCRIPT ERROR: Parse Error: Could not resolve class "DialogicTimeline", because of a parser error.
+          at: GDScript::reload (res://addons/dialogic/dialogic/Resources/TimelineResourceLoader.gd:44)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "tml" variable because the value doesn't have a set type.
+          at: GDScript::reload (res://addons/dialogic/dialogic/Resources/TimelineResourceLoader.gd:44)
+SCRIPT ERROR: Parse Error: Could not parse global class "DialogicTimeline" from "res://addons/dialogic/dialogic/Resources/timeline.gd".
+          at: GDScript::reload (res://addons/dialogic/dialogic/Resources/TimelineResourceLoader.gd:52)
+ERROR: Failed to load script "res://addons/dialogic/dialogic/Resources/TimelineResourceLoader.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+ERROR: Failed to add a custom resource loader, script 'res://addons/dialogic/dialogic/Resources/TimelineResourceLoader.gd' does not inherit 'ResourceFormatLoader'.
+   at: add_custom_resource_format_loader (core/io/resource_loader.cpp:1668)
+SCRIPT ERROR: Parse Error: Could not parse global class "DialogicCharacter" from "res://addons/dialogic/dialogic/Resources/character.gd".
+          at: GDScript::reload (res://addons/dialogic/dialogic/Resources/CharacterResourceSaver.gd:13)
+ERROR: Failed to load script "res://addons/dialogic/dialogic/Resources/CharacterResourceSaver.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+ERROR: Failed to add a custom resource saver, script 'res://addons/dialogic/dialogic/Resources/CharacterResourceSaver.gd' does not inherit 'ResourceFormatSaver'.
+   at: add_custom_resource_format_saver (core/io/resource_saver.cpp:242)
+SCRIPT ERROR: Parse Error: Could not parse global class "DialogicTimeline" from "res://addons/dialogic/dialogic/Resources/timeline.gd".
+          at: GDScript::reload (res://addons/dialogic/dialogic/Resources/TimelineResourceSaver.gd:13)
+ERROR: Failed to load script "res://addons/dialogic/dialogic/Resources/TimelineResourceSaver.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+ERROR: Failed to add a custom resource saver, script 'res://addons/dialogic/dialogic/Resources/TimelineResourceSaver.gd' does not inherit 'ResourceFormatSaver'.
+   at: add_custom_resource_format_saver (core/io/resource_saver.cpp:242)
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (182 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | AnonymousPro-Bold.ttf[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | AnonymousPro-BoldItalic.ttf[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | AnonymousPro-Italic.ttf[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | AnonymousPro-Regular.ttf[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | CourierPrime-Bold.ttf[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | CourierPrime-BoldItalic.ttf[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | CourierPrime-Italic.ttf[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | CourierPrime-Regular.ttf[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | LobsterTwo-Bold.ttf[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | LobsterTwo-BoldItalic.ttf[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | LobsterTwo-Italic.ttf[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | LobsterTwo-Regular.ttf[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | arrow.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | play.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | eyey.png[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | Folder.svg[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | green.png[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | GutIconV2_base.png[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | GutIconV2_no_shine.png[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | HSplitContainer.svg[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | red.png[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | Script.svg[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | VSplitContainer.svg[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | yellow.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | source_code_pro.fnt[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | icon_bg.png[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | default.svg[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | divide.svg[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | join.svg[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | leave.svg[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | minus.svg[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | multiply.svg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | plus.svg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | set.svg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | update.svg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | decrement_icon.svg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | increment_icon.svg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | add-folder.svg[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | close-icon.svg[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | closed-icon.svg[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | expand-icon.svg[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | open-icon.svg[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | variable.svg[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | variable_icon.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | warning.svg[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | character.svg[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | icon_character.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | portrait.svg[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | timeline.svg[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | add-character.svg[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | add-timeline.svg[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | dialogic-logo.svg[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | plugin-icon.svg[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | preview_character.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | preview_character_speaker.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | Unknown.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | BubbleEnd.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | rpg_box.webp[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | Roboto-Bold.ttf[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | Roboto-Italic.ttf[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | Roboto-Regular.ttf[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | next-indicator-dialogic-1.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | next-indicator.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | pl5 blink.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | pl5 doubt.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | pl5 hate.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | pl5 plot.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | pl5 sad.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | pl5 scoff.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | pl5 shy.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | pl5 surprise.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | pl5.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | pl3 avoid.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | pl3 blink.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | pl3 concept.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | pl3 confusion.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | pl3 doubt.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | pl3 happy.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | pl3 plot.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | pl3 sad.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | pl3 shy.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | pl3 surprise.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | anger.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | frown.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | joy.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | neutral.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | princess_blank.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | shock.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | smile.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | base1.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | base2.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | base3.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | base4.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | Portrait1.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | Portrait2.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | typing1.wav[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | typing2.wav[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | typing3.wav[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | typing4.wav[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | typing5.wav[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | icon_music.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | icon_sound.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | custom_portrait_thumbnail.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | default_portrait_thumbnail.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | icon_position.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | portrait_position.svg[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | simple_image_portrait_thumbnail.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | update_mirror.svg[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | update_portrait.svg[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | update_position.svg[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | update_position.svg.2023_09_23_08_37_47.0.svg[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | update_z_index.svg[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | clear_background.svg[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | clear_characters.svg[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | clear_music.svg[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | clear_positions.svg[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | clear_style.svg[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | clear_textbox.svg[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | background_layer_icon.svg[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | popup_glossary_layer_icon.svg[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | history_icon.svg[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | input_layer_icon.svg[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | speaker-textbox-icon.svg[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | text_bubble_layer_icon.svg[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | text_input_layer_icon.svg[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | choices_layer_icon.svg[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | portrait_layer_icon.svg[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | next.svg[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | textbox_layer_icon.svg[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | preview.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | add-glossary.svg[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | highlight_portrait_thumbnail.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | definition.svg[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | icon_jump.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | icon_label.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | icon_return.svg[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | layered_portrait_thumbnail.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | styles_icon.svg[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | node_dialog_text_icon.svg[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | node_name_label_icon.svg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | node_next_indicator_icon.svg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | add-variable.svg[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | variable.svg[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | 4000.wav[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | icon.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | icon.svg[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | quest_resource.svg[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | update.svg[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (182 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  59% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  59% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  95% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  95% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  98% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  98% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mreimport[22m | source_code_pro.fnt[39m[0m
+[   0% ] [90m[1mreimport[22m | source_code_pro.fnt[39m[0m
+[   1% ] [90m[1mreimport[22m | Roboto-Regular.ttf[39m[0m
+[   1% ] [90m[1mreimport[22m | Roboto-Italic.ttf[39m[0m
+[   2% ] [90m[1mreimport[22m | Roboto-Bold.ttf[39m[0m
+[   2% ] [90m[1mreimport[22m | LobsterTwo-Regular.ttf[39m[0m
+[   3% ] [90m[1mreimport[22m | LobsterTwo-Italic.ttf[39m[0m
+[   3% ] [90m[1mreimport[22m | LobsterTwo-BoldItalic.ttf[39m[0m
+[   4% ] [90m[1mreimport[22m | LobsterTwo-Bold.ttf[39m[0m
+[   4% ] [90m[1mreimport[22m | CourierPrime-Regular.ttf[39m[0m
+[   5% ] [90m[1mreimport[22m | CourierPrime-Italic.ttf[39m[0m
+[   6% ] [90m[1mreimport[22m | CourierPrime-BoldItalic.ttf[39m[0m
+[   6% ] [90m[1mreimport[22m | CourierPrime-Bold.ttf[39m[0m
+[   7% ] [90m[1mreimport[22m | AnonymousPro-Regular.ttf[39m[0m
+[   7% ] [90m[1mreimport[22m | AnonymousPro-Italic.ttf[39m[0m
+[   8% ] [90m[1mreimport[22m | AnonymousPro-BoldItalic.ttf[39m[0m
+[   8% ] [90m[1mreimport[22m | source_code_pro.fnt[39m[0m
+[   9% ] [90m[1mreimport[22m | Roboto-Regular.ttf[39m[0m
+[   9% ] [90m[1mreimport[22m | Roboto-Italic.ttf[39m[0m
+[  10% ] [90m[1mreimport[22m | Roboto-Bold.ttf[39m[0m
+[  10% ] [90m[1mreimport[22m | LobsterTwo-Regular.ttf[39m[0m
+[  11% ] [90m[1mreimport[22m | LobsterTwo-Italic.ttf[39m[0m
+[  12% ] [90m[1mreimport[22m | LobsterTwo-BoldItalic.ttf[39m[0m
+[  12% ] [90m[1mreimport[22m | LobsterTwo-Bold.ttf[39m[0m
+[  13% ] [90m[1mreimport[22m | CourierPrime-Regular.ttf[39m[0m
+[  13% ] [90m[1mreimport[22m | CourierPrime-Italic.ttf[39m[0m
+[  14% ] [90m[1mreimport[22m | CourierPrime-BoldItalic.ttf[39m[0m
+[  14% ] [90m[1mreimport[22m | CourierPrime-Bold.ttf[39m[0m
+[  15% ] [90m[1mreimport[22m | AnonymousPro-Regular.ttf[39m[0m
+[  15% ] [90m[1mreimport[22m | AnonymousPro-Italic.ttf[39m[0m
+[  16% ] [90m[1mreimport[22m | AnonymousPro-BoldItalic.ttf[39m[0m
+[  16% ] [90m[1mreimport[22m | AnonymousPro-Bold.ttf[39m[0m
+[  17% ] [90m[1mreimport[22m | clear_textbox.svg[39m[0m
+[  18% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  18% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  19% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  19% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  20% ] [90m[1mreimport[22m | background_layer_icon.svg[39m[0m
+[  20% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  21% ] [90m[1mreimport[22m | popup_glossary_layer_icon.svg[39m[0m
+[  21% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  22% ] [90m[1mreimport[22m | history_icon.svg[39m[0m
+[  22% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  23% ] [90m[1mreimport[22m | input_layer_icon.svg[39m[0m
+[  24% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  24% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  25% ] [90m[1mreimport[22m | speaker-textbox-icon.svg[39m[0m
+[  25% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  26% ] [90m[1mreimport[22m | text_bubble_layer_icon.svg[39m[0m
+[  26% ] [90m[1mreimport[22m | icon_music.png[39m[0m
+[  27% ] [90m[1mreimport[22m | icon_sound.png[39m[0m
+[  27% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  28% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  28% ] [90m[1mreimport[22m | custom_portrait_thumbnail.png[39m[0m
+[  29% ] [90m[1mreimport[22m | default_portrait_thumbnail.png[39m[0m
+[  30% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  30% ] [90m[1mreimport[22m | icon_position.png[39m[0m
+[  31% ] [90m[1mreimport[22m | portrait_position.svg[39m[0m
+[  31% ] [90m[1mreimport[22m | simple_image_portrait_thumbnail.png[39m[0m
+[  32% ] [90m[1mreimport[22m | update_mirror.svg[39m[0m
+[  32% ] [90m[1mreimport[22m | update_portrait.svg[39m[0m
+[  33% ] [90m[1mreimport[22m | update_position.svg[39m[0m
+[  33% ] [90m[1mreimport[22m | update_position.svg.2023_09_23_08_37_47.0.svg[39m[0m
+[  34% ] [90m[1mreimport[22m | update_z_index.svg[39m[0m
+[  34% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  35% ] [90m[1mreimport[22m | clear_background.svg[39m[0m
+[  36% ] [90m[1mreimport[22m | clear_characters.svg[39m[0m
+[  36% ] [90m[1mreimport[22m | clear_music.svg[39m[0m
+[  37% ] [90m[1mreimport[22m | clear_positions.svg[39m[0m
+[  37% ] [90m[1mreimport[22m | clear_style.svg[39m[0m
+[  38% ] [90m[1mreimport[22m | layered_portrait_thumbnail.png[39m[0m
+[  38% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  39% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  39% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  40% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  40% ] [90m[1mreimport[22m | styles_icon.svg[39m[0m
+[  41% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  42% ] [90m[1mreimport[22m | node_dialog_text_icon.svg[39m[0m
+[  42% ] [90m[1mreimport[22m | node_name_label_icon.svg[39m[0m
+[  43% ] [90m[1mreimport[22m | node_next_indicator_icon.svg[39m[0m
+[  43% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  44% ] [90m[1mreimport[22m | add-variable.svg[39m[0m
+[  44% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  45% ] [90m[1mreimport[22m | variable.svg[39m[0m
+[  45% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  46% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  46% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  47% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  48% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  48% ] [90m[1mreimport[22m | quest_resource.svg[39m[0m
+[  49% ] [90m[1mreimport[22m | update.svg[39m[0m
+[  49% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  50% ] [90m[1mreimport[22m | text_input_layer_icon.svg[39m[0m
+[  50% ] [90m[1mreimport[22m | choices_layer_icon.svg[39m[0m
+[  51% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  51% ] [90m[1mreimport[22m | portrait_layer_icon.svg[39m[0m
+[  52% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  53% ] [90m[1mreimport[22m | next.svg[39m[0m
+[  53% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  54% ] [90m[1mreimport[22m | textbox_layer_icon.svg[39m[0m
+[  54% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  55% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  55% ] [90m[1mreimport[22m | preview.png[39m[0m
+[  56% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  56% ] [90m[1mreimport[22m | add-glossary.svg[39m[0m
+[  57% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  57% ] [90m[1mreimport[22m | highlight_portrait_thumbnail.png[39m[0m
+[  58% ] [90m[1mreimport[22m | definition.svg[39m[0m
+[  59% ] [90m[1mreimport[22m | icon.svg[39m[0m
+[  59% ] [90m[1mreimport[22m | icon_jump.png[39m[0m
+[  60% ] [90m[1mreimport[22m | icon_label.png[39m[0m
+[  60% ] [90m[1mreimport[22m | icon_return.svg[39m[0m
+[  61% ] [90m[1mreimport[22m | set.svg[39m[0m
+[  61% ] [90m[1mreimport[22m | update.svg[39m[0m
+[  62% ] [90m[1mreimport[22m | decrement_icon.svg[39m[0m
+[  62% ] [90m[1mreimport[22m | increment_icon.svg[39m[0m
+[  63% ] [90m[1mreimport[22m | add-folder.svg[39m[0m
+[  63% ] [90m[1mreimport[22m | close-icon.svg[39m[0m
+[  64% ] [90m[1mreimport[22m | closed-icon.svg[39m[0m
+[  65% ] [90m[1mreimport[22m | expand-icon.svg[39m[0m
+[  65% ] [90m[1mreimport[22m | open-icon.svg[39m[0m
+[  66% ] [90m[1mreimport[22m | variable.svg[39m[0m
+[  66% ] [90m[1mreimport[22m | variable_icon.png[39m[0m
+[  67% ] [90m[1mreimport[22m | warning.svg[39m[0m
+[  67% ] [90m[1mreimport[22m | character.svg[39m[0m
+[  68% ] [90m[1mreimport[22m | icon_character.png[39m[0m
+[  68% ] [90m[1mreimport[22m | portrait.svg[39m[0m
+[  69% ] [90m[1mreimport[22m | timeline.svg[39m[0m
+[  69% ] [90m[1mreimport[22m | add-character.svg[39m[0m
+[  70% ] [90m[1mreimport[22m | add-timeline.svg[39m[0m
+[  71% ] [90m[1mreimport[22m | dialogic-logo.svg[39m[0m
+[  71% ] [90m[1mreimport[22m | plugin-icon.svg[39m[0m
+[  72% ] [90m[1mreimport[22m | preview_character.png[39m[0m
+[  72% ] [90m[1mreimport[22m | arrow.png[39m[0m
+[  73% ] [90m[1mreimport[22m | play.png[39m[0m
+[  73% ] [90m[1mreimport[22m | eyey.png[39m[0m
+[  74% ] [90m[1mreimport[22m | Folder.svg[39m[0m
+[  74% ] [90m[1mreimport[22m | green.png[39m[0m
+[  75% ] [90m[1mreimport[22m | GutIconV2_base.png[39m[0m
+[  75% ] [90m[1mreimport[22m | GutIconV2_no_shine.png[39m[0m
+[  76% ] [90m[1mreimport[22m | HSplitContainer.svg[39m[0m
+[  77% ] [90m[1mreimport[22m | red.png[39m[0m
+[  77% ] [90m[1mreimport[22m | Script.svg[39m[0m
+[  78% ] [90m[1mreimport[22m | VSplitContainer.svg[39m[0m
+[  78% ] [90m[1mreimport[22m | yellow.png[39m[0m
+[  79% ] [90m[1mreimport[22m | icon.png[39m[0m
+[  79% ] [90m[1mreimport[22m | icon_bg.png[39m[0m
+[  80% ] [90m[1mreimport[22m | default.svg[39m[0m
+[  80% ] [90m[1mreimport[22m | divide.svg[39m[0m
+[  80% ] [90m[1mreimport[22m | divide.svg[39m[0m
+[  81% ] [90m[1mreimport[22m | join.svg[39m[0m
+[  81% ] [90m[1mreimport[22m | leave.svg[39m[0m
+[  82% ] [90m[1mreimport[22m | minus.svg[39m[0m
+[  83% ] [90m[1mreimport[22m | multiply.svg[39m[0m
+[  83% ] [90m[1mreimport[22m | plus.svg[39m[0m
+[  84% ] [90m[1mreimport[22m | pl3 doubt.png[39m[0m
+[  84% ] [90m[1mreimport[22m | pl3 happy.png[39m[0m
+[  85% ] [90m[1mreimport[22m | pl3 plot.png[39m[0m
+[  85% ] [90m[1mreimport[22m | pl3 sad.png[39m[0m
+[  86% ] [90m[1mreimport[22m | pl3 shy.png[39m[0m
+[  86% ] [90m[1mreimport[22m | pl3 surprise.png[39m[0m
+[  87% ] [90m[1mreimport[22m | anger.png[39m[0m
+[  87% ] [90m[1mreimport[22m | frown.png[39m[0m
+[  88% ] [90m[1mreimport[22m | joy.png[39m[0m
+[  89% ] [90m[1mreimport[22m | neutral.png[39m[0m
+[  89% ] [90m[1mreimport[22m | princess_blank.png[39m[0m
+[  90% ] [90m[1mreimport[22m | shock.png[39m[0m
+[  90% ] [90m[1mreimport[22m | smile.png[39m[0m
+[  91% ] [90m[1mreimport[22m | base1.png[39m[0m
+[  91% ] [90m[1mreimport[22m | base2.png[39m[0m
+[  92% ] [90m[1mreimport[22m | base3.png[39m[0m
+[  92% ] [90m[1mreimport[22m | base4.png[39m[0m
+[  93% ] [90m[1mreimport[22m | Portrait1.png[39m[0m
+[  93% ] [90m[1mreimport[22m | Portrait2.png[39m[0m
+[  94% ] [90m[1mreimport[22m | preview_character_speaker.png[39m[0m
+[  95% ] [90m[1mreimport[22m | Unknown.png[39m[0m
+[  95% ] [90m[1mreimport[22m | BubbleEnd.png[39m[0m
+[  96% ] [90m[1mreimport[22m | source_code_pro.fnt[39m[0m
+[  96% ] [90m[1mreimport[22m | Roboto-Regular.ttf[39m[0m
+[  97% ] [90m[1mreimport[22m | Roboto-Italic.ttf[39m[0m
+[  97% ] [90m[1mreimport[22m | Roboto-Bold.ttf[39m[0m
+[  98% ] [90m[1mreimport[22m | LobsterTwo-Regular.ttf[39m[0m
+[  98% ] [90m[1mreimport[22m | LobsterTwo-Italic.ttf[39m[0m
+[  99% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (182 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+ERROR: Can't save resource to empty path. Provide non-empty path or a Resource with non-empty resource_path.
+   at: save (core/io/resource_saver.cpp:108)
+ERROR: Error saving editor settings to 
+   at: save (editor/settings/editor_settings.cpp:1525)
