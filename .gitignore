@@ -7,3 +7,4 @@ addons/tools/networking/godotsteam-templates/macos/macos.zip
 tests/import_test/.godot/
 *.zip
 __pycache__/
+tests/import_test/addons/
