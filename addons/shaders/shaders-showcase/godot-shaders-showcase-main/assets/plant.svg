@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- La base (abajo) queda fija y la punta (arriba) se mece. -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M128 240 C126 180 118 120 96 40" stroke="#3f8f3a" stroke-width="10"/>
+    <path d="M128 240 C130 170 146 110 176 56" stroke="#4fa846" stroke-width="10"/>
+    <path d="M128 240 C124 200 96 160 56 120" stroke="#5cbf52" stroke-width="9"/>
+    <path d="M128 240 C134 200 168 170 204 140" stroke="#3f8f3a" stroke-width="9"/>
+  </g>
+  <ellipse cx="96" cy="40" rx="14" ry="22" fill="#7bd96f" transform="rotate(-20 96 40)"/>
+  <ellipse cx="176" cy="56" rx="14" ry="22" fill="#7bd96f" transform="rotate(30 176 56)"/>
+  <ellipse cx="56" cy="120" rx="12" ry="20" fill="#6ccc60" transform="rotate(-50 56 120)"/>
+  <ellipse cx="204" cy="140" rx="12" ry="20" fill="#6ccc60" transform="rotate(55 204 140)"/>
+  <rect x="96" y="232" width="64" height="18" rx="6" fill="#8a5a3c"/>
+</svg>
