@@ -1,0 +1,25 @@
+config_version=5
+
+[application]
+config/name="KayKit Dash — عداء الكنوز"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[input]
+move_left={"deadzone":0.2,"events":[Object(InputEventKey,"keycode":65),Object(InputEventKey,"keycode":4194319)]}
+move_right={"deadzone":0.2,"events":[Object(InputEventKey,"keycode":68),Object(InputEventKey,"keycode":4194321)]}
+jump={"deadzone":0.2,"events":[Object(InputEventKey,"keycode":32)]}
+restart={"deadzone":0.2,"events":[Object(InputEventKey,"keycode":82),Object(InputEventKey,"keycode":4194309)]}
+start={"deadzone":0.2,"events":[Object(InputEventKey,"keycode":32),Object(InputEventKey,"keycode":4194309)]}
+
+[rendering]
+renderer/rendering_method="forward_plus"
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
