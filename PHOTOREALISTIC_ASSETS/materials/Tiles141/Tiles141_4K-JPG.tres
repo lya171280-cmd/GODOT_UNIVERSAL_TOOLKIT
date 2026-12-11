@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="acg_m51gqo7i"]
+
+[ext_resource type="Texture2D" uid="uid://acg_1k69ulfw" id="Color" path="./Tiles141_4K-JPG_Color.jpg"]
+[ext_resource type="Texture2D" uid="uid://acg_1ujl9kev" id="Displacement" path="./Tiles141_4K-JPG_Displacement.jpg"]
+[ext_resource type="Texture2D" uid="uid://acg_kxf06y32" id="Roughness" path="./Tiles141_4K-JPG_Roughness.jpg"]
+[ext_resource type="Texture2D" uid="uid://acg_8rx4u37t" id="NormalGL" path="./Tiles141_4K-JPG_NormalGL.jpg"]
+[resource]
+albedo_texture = ExtResource("Color")
+roughness_texture = ExtResource("Roughness")
+roughness_texture_channel = 4
+normal_texture = ExtResource("NormalGL")
+normal_enabled = true
+heightmap_texture = ExtResource("Displacement")
+heightmap_scale = 1.0
+heightmap_enabled = true
