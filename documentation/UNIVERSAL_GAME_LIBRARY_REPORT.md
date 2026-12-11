@@ -179,3 +179,29 @@
 - النسخ الاحتياطية v2: `/home/user/BACKUPS/UNIVERSAL_LIB_2026-12-10_V2/` (تُنجز بعد التقرير — تحقق SHA256 + bundle).
 - أرشيفات التنزيل: `/home/user/downloads/phase2/`, `phase2b/`, `phase3/` + سجلات `phase2*.log`, `phase3.log`.
 - GitHub: مستندات + manifest + تراخيص فقط (ثنائيات CC0 مقصود إبقاؤها خارج العام احترامًا للاشتراط — راجع 11.1).
+
+
+---
+
+## 📌 تحديث ختامي (2026-12-11) — رفع كل الأصول إلى GitHub + نسخة احتياطية V2
+
+**قرار المستخدم:** رفع كل ثنائيات الأصول إلى GitHub (التحقق أثبت CC0/OFL لكل الملفات). نُفذ عبر 9 commits متدرجة (دفعات 200-600MB):
+
+| Commit | المحتوى |
+|---|---|
+| `30084d3` | دفعة 1: docs, licenses, ui(+8 خطوط OFL), vfx, weapons, vehicles, audio, hdri, animations (UAL) |
+| `a92cdb3` | دفعة 2: characters (KayKit) + environments (KayKit + Quaternius) |
+| `f0bebbd` | دفعة 3: vegetation (طبيعتا Quaternius) + props (medieval village + furniture) |
+| `d4a3261` | دفعة 4: textures_2k |
+| `5834caa` | دفعة 5: textures_4k |
+| `b8a7864` | دفعة 6: textures_8k (يشمل nor_gl.jpg بـ 84MB — تحت حد GitHub 100MB) |
+| `49ef61e` | الإضافات الثلاث (proton_scatter, wigglebone, cyclops_level_builder) |
+
+**التحقق (API):** كل المسارات المؤشِّرة موجودة فعليًا (UAL glb 7.6MB, nor_gl.jpg 84.8MB, kaykit_adventurers/ ✅) — **الكل على GitHub الآن**.
+
+**تغيّر المسار:** الأصول انتقلت إلى داخل المستودع: `/home/user/GODOT_UNIVERSAL_TOOLKIT/UNIVERSAL_GAME_ASSETS/` (نفس البنية الداخلية).
+
+**الملفات المستحيلة على GitHub (5 فقط — حد صارم 100MB/ملف):**
+`limboai/godot-lib.template_debug.aar` (114MB)، `template_release.aar` (104MB)، `godot.linuxbsd.editor.x86_64` (144MB)، godotsteam win64 exe ×2 (105MB+111MB) — محلي في المكان نفسه + موثّقة في large_files_local.md.
+
+**النسخة الاحتياطية V2** (`/home/user/BACKUPS/UNIVERSAL_LIB_2026-12-10_V2/`): **19 tar دلتا** (كل إضافات المرحلة 2 + الإضافات + docs) — تحققت `tar -tf` **كلها سليمة** ✅ + `SHA256SUMS_V2.txt`. النسخة V1 (كاملة) محفوظة دون مساس — التغطية الكاملة: V1 = أساس كامل + V2 = دلتا المرحلة 2 + GitHub = نسخة كاملة خارجية. (نسخة الدلتا اتبعت مساحة القرص المتاحة؛ محاولة tar الكامل اقتُطعت وحُذفت كناقصة.)
