@@ -12,6 +12,13 @@ var player: Node3D
 func _ready() -> void:
 	add_to_group("enemies")
 	player = get_tree().get_first_node_in_group("player")
+	# real survival model if imported (keeps capsule as fallback)
+	var mp: PackedScene = load("res://assets/characters/survival.fbx")
+	if mp:
+		var m = mp.instantiate()
+		m.scale = Vector3.ONE * 0.01
+		add_child(m)
+		$Mesh.visible = false
 
 func setup(p_hp: int, p_atk: int, p_speed: float) -> void:
 	max_hp = p_hp; hp = p_hp; atk = p_atk; speed = p_speed
