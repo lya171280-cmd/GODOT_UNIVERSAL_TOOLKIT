@@ -159,8 +159,62 @@ func _build_ui() -> void:
 	ui_panel.add_child(v)
 	ui_center = _label(v, "⚔️  KayKit Dash — عداء الكنوز", font_big, 52, Color(1, 0.85, 0.35))
 	ui_center.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	ui_sub = _label(v, "استخدم A/D أو الأسهم للتبديل بين المسارات\nالمسافة = قفز    R = إعادة\nاضغط مسافة للبدء!", font_pix, 18, Color.WHITE)
+	ui_sub = _label(v, "استخدم الأزرار على الشاشة أو اسحب\nيمين/يسار للتبديل — اسحب للأعلى للقفز", font_pix, 18, Color.WHITE)
 	ui_sub.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	ui_action = Button.new()
+	ui_action.text = "▶  ابدأ اللعب"
+	ui_action.add_theme_font_override("font", font_big)
+	ui_action.add_theme_font_size_override("font_size", 34)
+	ui_action.custom_minimum_size = Vector2(340, 92)
+	ui_action.pressed.connect(_on_action_btn)
+	v.add_child(ui_action)
+	v.alignment = BoxContainer.ALIGNMENT_CENTER
+	_build_touch_controls(layer, font_big)
+
+var ui_action: Button
+
+func _build_touch_controls(layer: CanvasLayer, font: Font) -> void:
+	# phone-first: big thumb buttons (◀ ▶ left side, jump right side)
+	btn_left = _touch_btn(layer, "◀", font, Vector2(28, -28), Vector2(150, 150), Control.PRESET_BOTTOM_LEFT, _tap_move.bind(-1))
+	btn_right = _touch_btn(layer, "▶", font, Vector2(198, -28), Vector2(150, 150), Control.PRESET_BOTTOM_LEFT, _tap_move.bind(1))
+	btn_jump = _touch_btn(layer, "⤒", font, Vector2(-28, -28), Vector2(170, 170), Control.PRESET_BOTTOM_RIGHT, _tap_jump)
+
+var btn_left: Button
+var btn_right: Button
+var btn_jump: Button
+
+func _touch_btn(layer: CanvasLayer, txt: String, font: Font, off: Vector2, sz: Vector2, preset: int, cb: Callable) -> Button:
+	var b := Button.new()
+	b.text = txt
+	b.add_theme_font_override("font", font)
+	b.add_theme_font_size_override("font_size", 52)
+	b.custom_minimum_size = sz
+	if preset == Control.PRESET_BOTTOM_LEFT:
+		b.position = Vector2(off.x, 720 + off.y - sz.y)
+	else:
+		b.position = Vector2(1280 + off.x - sz.x, 720 + off.y - sz.y)
+	b.pressed.connect(cb)
+	layer.add_child(b)
+	return b
+
+func _on_action_btn() -> void:
+	if state == State.READY:
+		_start_game()
+	elif state == State.GAMEOVER:
+		get_tree().reload_current_scene()
+
+func _tap_move(d: int) -> void:
+	if state == State.RUNNING:
+		lane = clampi(lane + d, 0, 2)
+
+func _tap_jump() -> void:
+	if state == State.READY:
+		_start_game()
+	elif state == State.RUNNING and player.is_on_floor():
+		player.velocity.y = 8.4
+		_play(sfx_jump)
+
+var swipe_start := Vector2.ZERO
 
 func _label(parent: Node, text: String, font: Font, size: int, color: Color) -> Label:
 	var l := Label.new()
@@ -303,18 +357,25 @@ func _physics_process(delta: float) -> void:
 		cam.look_at(player.position + Vector3(0, 1, 0))
 
 func _unhandled_input(event: InputEvent) -> void:
+	# phone-first: swipe controls
+	if event is InputEventScreenTouch:
+		if event.pressed:
+			swipe_start = event.position
+			if state == State.READY:
+				_start_game()
+		else:
+			var d: Vector2 = event.position - swipe_start
+			if absf(d.x) > 60 and absf(d.x) > absf(d.y):
+				_tap_move(1 if d.x > 0 else -1)
+			elif d.y < -60:
+				_tap_jump()
+		return
 	if event.is_action_pressed("move_left") and state == State.RUNNING:
 		lane = maxi(lane - 1, 0)
 	elif event.is_action_pressed("move_right") and state == State.RUNNING:
 		lane = mini(lane + 1, 2)
 	elif event.is_action_pressed("jump"):
-		if state == State.READY:
-			_start_game()
-		elif state == State.RUNNING and player.is_on_floor():
-			player.velocity.y = 8.4
-			_play(sfx_jump)
-	elif event.is_action_pressed("start") and state == State.READY:
-		_start_game()
+		_tap_jump()
 	elif event.is_action_pressed("restart") and state == State.GAMEOVER:
 		get_tree().reload_current_scene()
 
@@ -345,7 +406,8 @@ func _on_obstacle_hit(body: Node3D, _ob: Node3D) -> void:
 		_save_best(best)
 	_update_ui()
 	ui_center.text = "💀 انتهت اللعبة!"
-	ui_sub.text = "النقاط: %d   |   العملات: %d   |   الأفضل: %d\nاضغط R للإعادة" % [int(score), coins, best]
+	ui_sub.text = "النقاط: %d   |   العملات: %d   |   الأفضل: %d" % [int(score), coins, best]
+	ui_action.text = "↺  إعادة اللعب"
 	ui_panel.visible = true
 
 func _play(s: AudioStream, pitch := 1.0) -> void:

@@ -23,3 +23,8 @@ renderer/rendering_method="forward_plus"
 [rendering]
 
 textures/vram_compression/import_etc2_astc=true
+
+[display]
+
+window/handheld/orientation=4
+window/stretch/aspect="expand"
