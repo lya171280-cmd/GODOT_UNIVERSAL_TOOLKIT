@@ -21,3 +21,4 @@ sha256sum <file>                    # verify against table below
 | addons/tools/networking/godotsteam-templates/win64/godotsteam.472.template.win64.exe | 105.9 | d5684d70f4c8 | .part00/.part01 |
 
 Full-length checksums: `LARGE_FILES_SHA256.txt` in the local backup folder `BACKUPS/UNIVERSAL_LIB_2026-12-10_V2/`.
+jacaranda_tree.bin split into parts (reassemble: cat *.part0* > original; sha256 in LARGE_BIN_SHA256.txt)

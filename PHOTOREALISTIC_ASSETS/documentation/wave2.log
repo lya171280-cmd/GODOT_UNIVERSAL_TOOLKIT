@@ -1,0 +1,41 @@
+== wave2 polyhaven ==
+hdri candidates: ['kloofendal_48d_partly_cloudy_puresky', 'brown_photostudio_02', 'moonless_golf', 'lilienstein', 'studio_small_09', 'dikhololo_night', 'satara_night', 'the_sky_is_on_fire', 'studio_small_08', 'kloppenheim_02', 'studio_small_03', 'spruit_sunrise', 'satara_night_no_lamps', 'meadow_2', 'canary_wharf']
+OK hdri kloofendal_48d_partly_cloudy_puresky: 19MB
+OK hdri brown_photostudio_02: 24MB
+OK hdri moonless_golf: 25MB
+OK hdri lilienstein: 26MB
+OK hdri studio_small_09: 23MB
+OK hdri dikhololo_night: 27MB
+OK hdri satara_night: 28MB
+OK hdri the_sky_is_on_fire: 22MB
+OK hdri studio_small_08: 22MB
+OK hdri kloppenheim_02: 26MB
+OK hdri studio_small_03: 24MB
+OK hdri spruit_sunrise: 22MB
+OK hdri satara_night_no_lamps: 28MB
+OK hdri meadow_2: 24MB
+OK hdri canary_wharf: 24MB
+model candidates: ['tree_small_02', 'jacaranda_tree', 'Camera_01', 'potted_plant_02', 'rock_moss_set_02', 'island_tree_02', 'Television_01', 'potted_plant_04', 'rock_moss_set_01', 'sofa_02', 'fern_02', 'celandine_01']
+OK model tree_small_02: 4 files, 0MB
+OK model jacaranda_tree: 4 files, 0MB
+OK model Camera_01: 4 files, 0MB
+OK model potted_plant_02: 4 files, 0MB
+OK model rock_moss_set_02: 4 files, 0MB
+OK model island_tree_02: 4 files, 0MB
+OK model Television_01: 3 files, 0MB
+OK model potted_plant_04: 4 files, 0MB
+OK model rock_moss_set_01: 4 files, 0MB
+OK model sofa_02: 3 files, 0MB
+OK model fern_02: 4 files, 0MB
+OK model celandine_01: 4 files, 0MB
+== wave2 done ==
+OK model island_tree_02: 11 files, 56MB
+OK model rock_moss_set_01: 5 files, 3MB
+OK model sofa_02: 5 files, 1MB
+OK model Television_01: 5 files, 1MB
+OK model potted_plant_04: 5 files, 5MB
+OK model fern_02: 5 files, 3MB
+OK model celandine_01: 5 files, 3MB
+FAIL model old_roots: HTTP Error 404: Not Found
+FAIL model cliff_stone_03: HTTP Error 404: Not Found
+FAIL model barrel_01: HTTP Error 404: Not Found
