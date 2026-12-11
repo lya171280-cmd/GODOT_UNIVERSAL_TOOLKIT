@@ -1,0 +1,4 @@
+All ambientCG assets are CC0 1.0 Universal (Public Domain Dedication).
+Source: https://ambientcg.com — "All assets are released under CC0".
+Material sets in materials/ downloaded 2026-12-11 (4K-JPG + 8K-JPG variants, 10-11 maps each:
+Color, Normal, Displacement, Ambient Occlusion, Roughness, Metalness, ColorOpacity, NormalGL, Displacement, ARM/usdc previews).

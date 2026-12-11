@@ -1,0 +1,38 @@
+== wave1 ambientCG ==
+[Wood] -> ['Wood099', 'Wood098']
+  OK Wood099 4K: 34MB zip, 10 maps
+  OK Wood098 4K: 73MB zip, 10 maps
+[Rock] -> ['Rock064', 'Rock063']
+  OK Rock064 4K: 102MB zip, 11 maps
+  OK Rock063 4K: 48MB zip, 11 maps
+[Concrete] -> ['Concrete049', 'Concrete048']
+  OK Concrete049 4K: 125MB zip, 11 maps
+  OK Concrete048 4K: 112MB zip, 12 maps
+[Metal] -> ['Metal064', 'Metal063']
+  OK Metal064 4K: 94MB zip, 11 maps
+  OK Metal063 4K: 62MB zip, 11 maps
+[Fabric] -> ['Fabric087', 'Fabric086']
+  OK Fabric087 4K: 109MB zip, 11 maps
+  OK Fabric086 4K: 76MB zip, 10 maps
+[Bricks] -> ['Bricks113A', 'Bricks105']
+  OK Bricks113A 4K: 93MB zip, 11 maps
+  OK Bricks105 4K: 53MB zip, 11 maps
+[Ground] -> ['Ground111', 'Ground110']
+  OK Ground111 4K: 122MB zip, 11 maps
+  OK Ground110 4K: 120MB zip, 11 maps
+[Tiles] -> ['Tiles141', 'Tiles143']
+  OK Tiles141 4K: 69MB zip, 10 maps
+  OK Tiles143 4K: 68MB zip, 10 maps
+[Plaster] -> ['Plaster001', 'Plaster007']
+  OK Plaster001 4K: 95MB zip, 10 maps
+  OK Plaster007 4K: 97MB zip, 11 maps
+[Bark] -> ['Bark016', 'Bark014']
+  OK Bark016 4K: 94MB zip, 11 maps
+  OK Bark014 4K: 104MB zip, 11 maps
+[Sand] -> []
+[Marble] -> ['Marble012', 'Marble016']
+  OK Marble012 4K: 56MB zip, 10 maps
+  OK Marble016 4K: 35MB zip, 10 maps
+OK 8K hero Wood099: 186MB, 10 maps
+OK 8K hero Wood098: 310MB, 10 maps
+== wave1 done ==
