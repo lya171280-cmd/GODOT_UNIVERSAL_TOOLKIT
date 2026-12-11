@@ -9,3 +9,5 @@ tests/import_test/.godot/
 __pycache__/
 tests/import_test/addons/
 !addons/cyclops_level_builder/art/fonts/Roboto.zip
+games/kaykit_dash/.godot/
+games/*/web/
