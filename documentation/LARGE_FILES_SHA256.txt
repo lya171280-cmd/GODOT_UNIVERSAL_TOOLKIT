@@ -1,0 +1,8 @@
+747b10617d779b3d589ed8abf0e425dbaab8552e47f959573de683c4b4ba7f4f  addons/ai/limboai/godot-lib.template_debug.aar
+1587f1fc42bb8300ec27fce35eb8ba5cf626ee7f19df159fe7c44dc932cf5282  addons/ai/limboai/godot-lib.template_release.aar
+d0e8feb5f3b26c32835cba84efdd01be4901a28feb343f5b3d3c6f752327a1ae  addons/ai/limboai/godot.linuxbsd.editor.x86_64
+399a14e001e9c95a246a3f948599d6eb6ff497f4290bc917f3d0d4ecb515250a  addons/tools/networking/godotsteam-templates/macos/macos.zip
+3b11ff45e5b5cf444b5fe06dd10e2854d8cedafe14aa627cb5653f1010ac0a11  addons/tools/networking/godotsteam-templates/win32/godotsteam.472.debug.template.win32.exe
+7d7945d0baca83a942bf3a48e0db5a6623818e0757aa9490b594eabb105e105e  addons/tools/networking/godotsteam-templates/win32/godotsteam.472.template.win32.exe
+8169d212ef81fb542f65845a3ce5b0fe0ee45d6dda838bbf9fe95e2ce20c134a  addons/tools/networking/godotsteam-templates/win64/godotsteam.472.debug.template.win64.exe
+d5684d70f4c8c046de42a904b7a61cd1fcde55365d4cafc2343c1dc96f2442e2  addons/tools/networking/godotsteam-templates/win64/godotsteam.472.template.win64.exe
