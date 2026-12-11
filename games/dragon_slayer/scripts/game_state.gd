@@ -11,6 +11,12 @@ signal boss_active(name)
 
 const SAVE_PATH := "user://save_game.json"
 
+const CHARACTERS := [
+	{"name": "Rogue", "scene": "res://assets/characters/rogue.fbx", "cost": 0},
+	{"name": "Survivor", "scene": "res://assets/characters/survival.fbx", "cost": 500},
+]
+var char_idx := 0
+
 var level := 1
 var xp := 0
 var gold := 0
