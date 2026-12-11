@@ -203,6 +203,26 @@ text = "DODGE"
 [node name="AttackBtn" type="Button" parent="HUD/Buttons"]
 text = "ATTACK"
 
+[node name="CharSelect" type="PanelContainer" parent="HUD"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -260.0
+offset_top = -180.0
+offset_right = 260.0
+offset_bottom = 180.0
+
+[node name="CharTitle" type="Label" parent="HUD/CharSelect"]
+horizontal_alignment = 1
+text = "CHOOSE YOUR HERO"
+
+[node name="CharList" type="VBoxContainer" parent="HUD/CharSelect"]
+unique_name_in_owner = true
+
 [node name="ShopPanel" type="PanelContainer" parent="HUD"]
 unique_name_in_owner = true
 visible = false
@@ -245,6 +265,9 @@ offset_bottom = 120.0
 horizontal_alignment = 1
 text = "DRAGON SLAYER: SHADOW REALM"
 
+[node name="CharsBtn" type="Button" parent="MenuScreen/MenuBox"]
+text = "CHOOSE HERO"
+
 [node name="StartBtn" type="Button" parent="MenuScreen/MenuBox"]
 text = "START GAME"
 
@@ -286,6 +309,7 @@ text = "SAVE & QUIT"
 [connection signal="pressed" from="HUD/Buttons/AttackBtn" to="HUD" method="_on_attack_btn_pressed"]
 [connection signal="pressed" from="HUD/Buttons/DodgeBtn" to="HUD" method="_on_dodge_btn_pressed"]
 [connection signal="pressed" from="HUD/Buttons/SpellBtn" to="HUD" method="_on_spell_btn_pressed"]
+[connection signal="pressed" from="MenuScreen/MenuBox/CharsBtn" to="." method="_on_chars_btn_pressed"]
 [connection signal="pressed" from="MenuScreen/MenuBox/StartBtn" to="." method="_on_start_btn_pressed"]
 [connection signal="pressed" from="GameOverScreen/OverBox/RestartBtn" to="." method="_on_restart_btn_pressed"]
 [connection signal="pressed" from="GameOverScreen/OverBox/QuitBtn" to="." method="_on_quit_btn_pressed"]
