@@ -18,6 +18,13 @@ var spell_cd := 0.0
 
 func _ready() -> void:
 	GameState.hp_changed.emit(GameState.hp, GameState.max_hp)
+	# real Rogue model if imported (capsule stays as fallback/collision)
+	var mp: PackedScene = load("res://assets/characters/rogue.fbx")
+	if mp:
+		var m = mp.instantiate()
+		m.scale = Vector3.ONE * 0.01
+		$Mesh.add_child(m)
+		$Mesh.mesh = null
 
 func _physics_process(delta: float) -> void:
 	attack_timer = max(0.0, attack_timer - delta)
