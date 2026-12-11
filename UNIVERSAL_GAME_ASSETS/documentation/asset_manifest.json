@@ -1,0 +1,632 @@
+[
+ {
+  "category": "textures_2k",
+  "name": "aerial_asphalt_01",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 8.98,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "aerial_grass_rock",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 10.12,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "aerial_ground_rock",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 8.14,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "aerial_rocks_01",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 11.37,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "aerial_rocks_02",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 9.87,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "aerial_rocks_04",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 10.13,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "aerial_sand",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 7.43,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "aerial_wood_snips",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 12.02,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "anti_skid_tiles",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 10.59,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "anti_slip_concrete",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 12.85,
+  "resolution": "2k"
+ },
+ {
+  "category": "textures_4k",
+  "name": "aerial_asphalt_01",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 34.87,
+  "resolution": "4k"
+ },
+ {
+  "category": "textures_4k",
+  "name": "aerial_grass_rock",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 39.87,
+  "resolution": "4k"
+ },
+ {
+  "category": "textures_4k",
+  "name": "aerial_ground_rock",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 31.07,
+  "resolution": "4k"
+ },
+ {
+  "category": "textures_4k",
+  "name": "aerial_rocks_01",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 39.49,
+  "resolution": "4k"
+ },
+ {
+  "category": "textures_4k",
+  "name": "aerial_rocks_02",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 35.01,
+  "resolution": "4k"
+ },
+ {
+  "category": "textures_8k",
+  "name": "aerial_asphalt_01",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 136.19,
+  "resolution": "8k"
+ },
+ {
+  "category": "textures_8k",
+  "name": "aerial_grass_rock",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 5,
+  "size_mb": 166.56,
+  "resolution": "8k"
+ },
+ {
+  "category": "hdri",
+  "name": "art_studio_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 6.41,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "autumn_forest_01_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 7.21,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "autumn_forest_02_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 7.24,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "autumn_forest_03_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 7.2,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "autumn_forest_04_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 7.38,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "bambanani_sunset_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 6.19,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "belfast_farmhouse_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 5.82,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "belfast_open_field_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 6.2,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "belfast_sunset_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 5.99,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "belfast_sunset_puresky_2k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 4.35,
+  "resolution": "2k"
+ },
+ {
+  "category": "hdri",
+  "name": "art_studio_4k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 25.32,
+  "resolution": "4k"
+ },
+ {
+  "category": "hdri",
+  "name": "autumn_forest_01_4k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 27.97,
+  "resolution": "4k"
+ },
+ {
+  "category": "hdri",
+  "name": "autumn_forest_02_4k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 28.44,
+  "resolution": "4k"
+ },
+ {
+  "category": "hdri",
+  "name": "autumn_forest_03_4k",
+  "source": "polyhaven.com",
+  "license": "CC0",
+  "files": 1,
+  "size_mb": 28.41,
+  "resolution": "4k"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Wood099",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 10,
+  "size_mb": 7.21,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Wood098",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 10,
+  "size_mb": 16.06,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Concrete049",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 34.74,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Concrete048",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 12,
+  "size_mb": 27.65,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Metal064",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 22.92,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Metal063",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 17.51,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Fabric087",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 31.92,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Fabric086",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 10,
+  "size_mb": 22.78,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Ground111",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 32.81,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Rock064",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 27.12,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Ground111",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 32.81,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Ground110",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 33.53,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Tiles141",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 10,
+  "size_mb": 16.08,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Tiles143",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 10,
+  "size_mb": 16.18,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Bricks113A",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 25.29,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_2k",
+  "name": "Bricks105",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 14.25,
+  "resolution": "2K"
+ },
+ {
+  "category": "textures_4k",
+  "name": "Wood099",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 10,
+  "size_mb": 34.62,
+  "resolution": "4K"
+ },
+ {
+  "category": "textures_4k",
+  "name": "Metal064",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 94.16,
+  "resolution": "4K"
+ },
+ {
+  "category": "textures_4k",
+  "name": "Concrete049",
+  "source": "ambientcg.com",
+  "license": "CC0",
+  "files": 11,
+  "size_mb": 125.32,
+  "resolution": "4K"
+ },
+ {
+  "category": "audio",
+  "name": "digital-audio",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 68,
+  "size_mb": 1.02,
+  "resolution": ""
+ },
+ {
+  "category": "audio",
+  "name": "interface-sounds",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 104,
+  "size_mb": 0.92,
+  "resolution": ""
+ },
+ {
+  "category": "ui",
+  "name": "game-icons",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 443,
+  "size_mb": 3.88,
+  "resolution": ""
+ },
+ {
+  "category": "environments",
+  "name": "nature-kit",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 3626,
+  "size_mb": 28.08,
+  "resolution": "mixed"
+ },
+ {
+  "category": "environments",
+  "name": "city-kit-roads",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 496,
+  "size_mb": 6.69,
+  "resolution": "mixed"
+ },
+ {
+  "category": "environments",
+  "name": "castle-kit",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 406,
+  "size_mb": 6.53,
+  "resolution": "mixed"
+ },
+ {
+  "category": "environments",
+  "name": "space-kit",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 1702,
+  "size_mb": 17.97,
+  "resolution": "mixed"
+ },
+ {
+  "category": "environments",
+  "name": "city-kit-commercial",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 228,
+  "size_mb": 10.67,
+  "resolution": "mixed"
+ },
+ {
+  "category": "characters",
+  "name": "blocky-characters",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 158,
+  "size_mb": 12.26,
+  "resolution": "mixed"
+ },
+ {
+  "category": "characters",
+  "name": "mini-characters",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 233,
+  "size_mb": 21.98,
+  "resolution": "mixed"
+ },
+ {
+  "category": "characters",
+  "name": "animated-characters-protagonists",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 51,
+  "size_mb": 8.68,
+  "resolution": "mixed"
+ },
+ {
+  "category": "characters",
+  "name": "animated-characters-retro",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 15,
+  "size_mb": 2.16,
+  "resolution": "mixed"
+ },
+ {
+  "category": "characters",
+  "name": "animated-characters-survivors",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 21,
+  "size_mb": 2.28,
+  "resolution": "mixed"
+ },
+ {
+  "category": "vehicles",
+  "name": "car-kit",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 268,
+  "size_mb": 13.81,
+  "resolution": "mixed"
+ },
+ {
+  "category": "vfx",
+  "name": "particle-pack",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 200,
+  "size_mb": 14.52,
+  "resolution": "mixed"
+ },
+ {
+  "category": "vfx",
+  "name": "splat-pack",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 117,
+  "size_mb": 0.44,
+  "resolution": "mixed"
+ },
+ {
+  "category": "weapons",
+  "name": "blaster-kit",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 220,
+  "size_mb": 4.34,
+  "resolution": "mixed"
+ },
+ {
+  "category": "audio",
+  "name": "impact-sounds",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 134,
+  "size_mb": 0.99,
+  "resolution": "mixed"
+ },
+ {
+  "category": "audio",
+  "name": "rpg-audio",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 56,
+  "size_mb": 1.0,
+  "resolution": "mixed"
+ },
+ {
+  "category": "audio",
+  "name": "music-jingles",
+  "source": "kenney.nl",
+  "license": "CC0",
+  "files": 95,
+  "size_mb": 1.37,
+  "resolution": "mixed"
+ }
+]

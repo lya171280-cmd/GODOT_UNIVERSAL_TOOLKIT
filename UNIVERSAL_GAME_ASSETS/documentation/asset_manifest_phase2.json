@@ -1,0 +1,102 @@
+{
+ "phase": 2,
+ "date": "2026-12-10",
+ "packs": [
+  {
+   "name": "KayKit Adventurers Character Pack 1.0",
+   "path": "characters/kaykit_adventurers",
+   "license": "CC0-1.0",
+   "source": "github:KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+   "files": 72,
+   "bytes": 18751016
+  },
+  {
+   "name": "KayKit Skeletons Character Pack 1.0",
+   "path": "characters/kaykit_skeletons",
+   "license": "CC0-1.0",
+   "source": "github:KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+   "files": 34,
+   "bytes": 19633386
+  },
+  {
+   "name": "KayKit Dungeon Remastered 1.0",
+   "path": "environments/kaykit_dungeon_remastered",
+   "license": "CC0-1.0",
+   "source": "github:KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+   "files": 622,
+   "bytes": 17013515
+  },
+  {
+   "name": "KayKit Medieval Hexagon Pack 1.0",
+   "path": "environments/kaykit_medieval_hexagon",
+   "license": "CC0-1.0",
+   "source": "github:KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "files": 996,
+   "bytes": 29874517
+  },
+  {
+   "name": "Quaternius Modular Dungeon Pack",
+   "path": "environments/quaternius_dungeon",
+   "license": "CC0-1.0",
+   "source": "itch:quaternius.itch.io/lowpoly-modular-dungeon-pack",
+   "files": 194,
+   "bytes": 34836357
+  },
+  {
+   "name": "KayKit Furniture Bits 1.0",
+   "path": "props/kaykit_furniture",
+   "license": "CC0-1.0",
+   "source": "github:KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+   "files": 216,
+   "bytes": 2082671
+  },
+  {
+   "name": "Quaternius Medieval Village MegaKit",
+   "path": "props/quaternius_medieval_village",
+   "license": "CC0-1.0",
+   "source": "itch:quaternius.itch.io/medieval-village-megakit",
+   "files": 936,
+   "bytes": 174347235
+  },
+  {
+   "name": "Quaternius 150 LowPoly Nature Models",
+   "path": "vegetation/quaternius_nature150",
+   "license": "CC0-1.0",
+   "source": "itch:quaternius.itch.io/150-lowpoly-nature-models",
+   "files": 602,
+   "bytes": 99619471
+  },
+  {
+   "name": "Quaternius Stylized Nature MegaKit",
+   "path": "vegetation/quaternius_stylized_nature",
+   "license": "CC0-1.0",
+   "source": "itch:quaternius.itch.io/stylized-nature-megakit",
+   "files": 454,
+   "bytes": 122116746
+  },
+  {
+   "name": "Quaternius Medieval Weapons Pack",
+   "path": "weapons/quaternius_weapons",
+   "license": "CC0-1.0",
+   "source": "itch:quaternius.itch.io/lowpoly-medieval-weapons",
+   "files": 97,
+   "bytes": 24675825
+  },
+  {
+   "name": "Quaternius Universal Animation Library Standard (379 clips)",
+   "path": "animations/quaternius_ual",
+   "license": "CC0-1.0",
+   "source": "itch:quaternius.itch.io/universal-animation-library",
+   "files": 9,
+   "bytes": 63648179
+  },
+  {
+   "name": "Google Fonts UI pack (8 families)",
+   "path": "ui/fonts",
+   "license": "OFL-1.1",
+   "source": "github:google/fonts",
+   "files": 9,
+   "bytes": 1767712
+  }
+ ]
+}
