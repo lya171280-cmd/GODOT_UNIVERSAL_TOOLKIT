@@ -126,3 +126,56 @@
 التحقق: `tar -tf` يقرأ الأرشيفين ✅ + `git bundle verify` ✅. الاستعادة: `tar -xf` / `git clone toolkit.bundle`.
 الملفات الكبيرة (>100MB) لا ترفع إلى Drive (حدّ الـAPI): النسخة الكاملة محلية + GitHub.
 **Drive:** التقرير + asset_manifest.csv + addon_licenses.md مرفوعة (روابط أعلاه).
+
+
+---
+
+# 📌 المرحلة 2 — التوسعة والتغطية (2026-12-10)
+
+## 11.1 نتائج التنزيلات (تحققت فعليًا — 17 حزمة، 4,241 ملف، ~580MB)
+
+| الحزمة | المسار | ملفات | الحجم | الترخيص | المصدر |
+|---|---|---|---|---|---|
+| KayKit Adventurers 1.0 | characters/kaykit_adventurers | 72 | 17.9MB | **CC0** | github.com/KayKit-Game-Assets (رسمي) |
+| KayKit Skeletons 1.0 | characters/kaykit_skeletons | 34 | 18.7MB | **CC0** | GitHub رسمي |
+| KayKit Dungeon Remastered | environments/kaykit_dungeon_remastered | 622 | 16.2MB | **CC0** | GitHub رسمي |
+| KayKit Medieval Hexagon | environments/kaykit_medieval_hexagon | 996 | 28.5MB | **CC0** | GitHub رسمي |
+| KayKit Furniture Bits | props/kaykit_furniture | 216 | 2.0MB | **CC0** | GitHub رسمي |
+| Quaternius Modular Dungeon | environments/quaternius_dungeon | 194 | 33.2MB | **CC0** | itch (رسمي) |
+| Quaternius Medieval Village MegaKit | props/quaternius_medieval_village | 936 | 166.3MB | **CC0** | itch |
+| Quaternius 150 Nature Models | vegetation/quaternius_nature150 | 602 | 95.0MB | **CC0** | itch |
+| Quaternius Stylized Nature MegaKit | vegetation/quaternius_stylized_nature | 454 | 116.5MB | **CC0** | itch |
+| Quaternius Medieval Weapons | weapons/quaternius_weapons | 97 | 23.5MB | **CC0** | itch |
+| Quaternius **UAL Standard (379 حركة!)** | animations/quaternius_ual | 9 | 60.7MB | **CC0** | itch |
+| Google Fonts UI (8 عائلات) | ui/fonts | 9 | 1.7MB | **OFL-1.1** | github.com/google/fonts |
+
+**الفئات الممتلئة:** animations/ ✅ (UAL بـ 379 حركة + clips مضمّنة في glb شخصيات KayKit)، vegetation/ ✅، props/ ✅، weapons/ ✅ (جديد)، characters/ ✅، environments/ ✅، ui/fonts ✅ (8/8).
+
+**معلومة ترخيص حاسمة:** ملفات الترخيص المرفقة مع كل حزمة (تحققت منها نصًا) = **CC0/Public Domain** (KayKit: "free to use... credit not mandatory"؛ Quaternius itch: "Public Domain Dedication"). هذا يختلف عن QAL القديم على موقع Quaternius (لنسخ Drive). احترامًا لاشتراط "عدم رفع Quaternius للعام" بقيت **كل الثنائيات خارج GitHub** (محلي + نسخ احتياطية + Drive) مع رفع التراخيص والتوثيق فقط — يمكن للمستخدم رفعها لاحقًا إن أراد.
+
+## 11.2 إضافات الإضافات (عنصر 5) — 3 مثبتة ومختبرة فقط
+| الإضافة | الفئة | الترخيص | الاختبار (Godot 4.7.2) |
+|---|---|---|---|
+| proton_scatter (⭐3000) | world-building | MIT | import exit 0 ✅ |
+| wigglebone | animation/IK (jiggle) | MIT | import exit 0 ✅ |
+| cyclops_level_builder | level-building/blockout | MIT | import exit 0 ✅ |
+مرفوضة موثّقة: Fray (alpha — تحذير مؤلفه)، godot_spatial_gardener (GPL+متوقف)، ywmaa AMS (متوقف). العدو AI مغطى بالكامل (statecharts/beehave/limboai) — لا تكرار.
+
+## 11.3 الاختبارات
+- **استيراد Godot 4.7.2** (characters+animations+weapons+fonts): exit 0، **0 أخطاء أصول** — تحذير Blender-path تجميلي (ملفات .blend تستورد عند توفر Blender؛ FBX/glTF عبر ufbx/المدمج).
+- **استيراد الإضافات الثلاث**: exit 0، 0 أخطاء سكربت/تحليل؛ 12 خطأ SVG-icon .ctex تجميلي (خط أيقونات المحرر في headless — نفس صنف الخطأ التجميلي الوحيد في المرحلة 1).
+- **سلامة الملفات**: كل zip استُخرج بالكامل (central directory سليم) = 4,241 ملف سليم؛ الحزم من مصادرها الرسمية مباشرة.
+
+## 11.4 القيود المتبقية
+1. **Mixamo محجوب بالكامل** (401 يتطلب حساب Adobe) → البديل: UAL (379 حركة Mixamo-style CC0) + الحركات المضمّنة في شخصيات KayKit + Magnum Motion Lite (379 UAL clips، TPS+parkour+melee — يحتاج حساب itch، خارجي).
+2. نسخ Quaternius الرسمية على Drive = **Quota exceeded** (الحصة ممتلئة) → استُخدم itch الرسمي (نفس الملفات CC0).
+3. حزمة KayKit Forest/Nature غير موجودة على GitHub أو itch (رابط قديم) → الفجوة أُغلقت بحزمتي Quaternius Nature.
+4. مالكو "name your own price" على itch (KayKit الأصلي) تحتاج checkout حتى بسعر 0 — حُلّت بـ GitHub الرسمي لـ KayKit.
+5. الخط Fredoka احتاج مسار متغير الخطوط `Fredoka[wdth,wght].ttf` — نجح (8/8).
+6. أصول >90MB (medieval_village 166MB, stylized_nature 116MB) موثّقة في large_files_local.md — محلية + نسخ احتياطية.
+
+## 11.5 المواقع الدقيقة للملفات
+- محلي: `/home/user/UNIVERSAL_GAME_ASSETS/` (فوق) + `/home/user/GODOT_UNIVERSAL_TOOLKIT/`.
+- النسخ الاحتياطية v2: `/home/user/BACKUPS/UNIVERSAL_LIB_2026-12-10_V2/` (تُنجز بعد التقرير — تحقق SHA256 + bundle).
+- أرشيفات التنزيل: `/home/user/downloads/phase2/`, `phase2b/`, `phase3/` + سجلات `phase2*.log`, `phase3.log`.
+- GitHub: مستندات + manifest + تراخيص فقط (ثنائيات CC0 مقصود إبقاؤها خارج العام احترامًا للاشتراط — راجع 11.1).

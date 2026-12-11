@@ -38,3 +38,11 @@ All installed addons verified per-folder. Every license below allows commercial 
 
 ## Full texts
 Per-addon license texts live inside each addon folder; copies collected under licenses/.
+
+## Phase-2 additions (2026-12-10)
+| Addon | Source | License | Notes |
+|---|---|---|---|
+| proton_scatter | github.com/HungryProton/scatter (main) | MIT | World-building scatter tool; nested addons/ flattened |
+| wigglebone | github.com/detomon/wigglebone (master) | MIT | Skeleton jiggle modifiers (SkeletonModifier3D) |
+| cyclops_level_builder | github.com/blackears/cyclopsLevelBuilder (master) | MIT | CSG block level builder; nested godot/addons/cyclops_level_builder flattened |
+Import test Godot 4.7.2: exit 0, 0 script/parse errors; 12 cosmetic SVG-icon .ctex errors (sandbox headless icon pipeline) + Blender-path warning (cosmetic).
